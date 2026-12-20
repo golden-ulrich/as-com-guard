@@ -310,22 +310,22 @@ if role == "Téléconseiller (Agent)":
 
         st.markdown(
             f"""
-            * {fa_icon('fa-ban', '#dc2626')}
+            *
               **Règle n°1 – Zéro papier :**
               il est strictement interdit de noter des numéros ou
               coordonnées bancaires sur du papier libre.
 
-            * {fa_icon('fa-desktop', '#0068c9')}
+            * 
               **Règle n°2 – Verrouillage :**
               verrouillez systématiquement votre session
               (`Windows + L`) dès que vous quittez votre poste.
 
-            * {fa_icon('fa-user-check', '#16a34a')}
+            * 
               **Règle n°3 – Authentification :**
               ne divulguez aucune information sans avoir validé
               les questions de sécurité avec l'appelant.
 
-            * {fa_icon('fa-usb', '#d97706')}
+            * 
               **Règle n°4 – Périphériques :**
               l'utilisation de téléphones personnels ou de clés USB
               sur le plateau est proscrite.
